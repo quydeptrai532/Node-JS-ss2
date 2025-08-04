@@ -1,4 +1,4 @@
-// Định nghĩa hàm formatDate và export
+
 export function formatDate(dateString) {
     const date = new Date(dateString);
 
